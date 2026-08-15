@@ -1,0 +1,30 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# Machine-specific state and backups
+backups/
+private/
+state/
+*.local.json
+*.local.toml
+*.local.yaml
+*.local.yml
+
+# Tool caches and generated files
+.claude/settings.local.json
+.codex-log/
+.opencode/
+node_modules/
+__pycache__/
+*.pyc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/settings.json

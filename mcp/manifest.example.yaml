@@ -1,0 +1,55 @@
+version: 1
+
+# 这是能力与策略清单，不是可直接运行的密钥配置。
+# 真实认证信息必须来自环境变量或平台安全存储。
+
+capabilities:
+  context7:
+    kind: mcp
+    default_scope: global
+    default_state: enabled
+    purpose: current_library_documentation
+
+  deepwiki:
+    kind: mcp
+    default_scope: global
+    default_state: on_demand
+    purpose: understand_large_open_source_repositories
+
+  playwright:
+    kind: mcp_or_cli
+    default_scope: project
+    default_state: on_demand
+    purpose: deterministic_browser_testing
+    note: prefer_cli_and_test_runner_for_repeatable_coding_workflows
+
+  chrome-devtools:
+    kind: mcp_or_native_plugin
+    default_scope: project
+    default_state: on_demand
+    purpose: browser_console_network_and_performance_debugging
+
+  browser-harness:
+    kind: cli_and_skill
+    default_scope: user
+    default_state: pilot
+    purpose: adaptive_authenticated_browser_workflows
+    recordings: disabled
+
+  tavily:
+    kind: mcp
+    default_scope: project
+    default_state: disabled
+    purpose: research_agent_search
+
+  shadcn:
+    kind: mcp
+    default_scope: project
+    default_state: disabled
+    purpose: registry_search_and_component_installation
+
+  filesystem:
+    kind: mcp
+    default_scope: none
+    default_state: not_recommended
+    purpose: redundant_with_native_file_tools
